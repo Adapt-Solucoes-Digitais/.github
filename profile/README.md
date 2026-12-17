@@ -59,6 +59,7 @@ O nome vem de adaptação. O símbolo é uma sinapse: no travessão do **A**, do
 |---|---|
 | [Nêga Maluca Assistência Técnica](https://nega-maluca-assistencia-tecnica.adapt-tec.workers.dev) | Conserto de celular em Jarinu/SP, com orçamento direto pelo WhatsApp. |
 | [Viela Studio](https://viela-studio.adapt-tec.workers.dev) · *conceito* | Loja de streetwear em Next.js, Supabase e Mercado Pago. |
+| [Querceto Trattoria](https://querceto-trattoria.adapt-tec.workers.dev) · *conceito* | Trattoria italiana com cardápio por categoria, reserva pelo WhatsApp e abertura em placa. |
 | [Boteco do Nono](https://boteco-do-nono.adapt-tec.workers.dev) · *conceito* | Boteco com a casa principal e a filial no mesmo site. |
 
 Os marcados como *conceito* são marcas fictícias, feitas para mostrar o que dá para construir.
